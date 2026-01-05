@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+<style>
+    .logo-img {
+    height: 100px;      /* header ke according */
+    width: auto;
+}
+ .whatsapp-btn {
+        position: fixed;
+        bottom: 100px;
+        right: 25px;
+        z-index: 9999;
+        background-color: #25D366;
+        color: white;
+        border-radius: 50%;
+        width: 60px;
+        height: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+        transition: transform 0.3s;
+    }
+
+    .whatsapp-btn:hover {
+        transform: scale(1.1);
+    }
+
+    .whatsapp-btn i {
+        font-size: 28px;
+    }
+</style>
+<head>
+    <meta charset="utf-8">          
+    <title>swastik diagnostic center choti sadri [R. J.] </title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=Red+Rose:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.4/font/bootstrap-icons.css">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;"></div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Topbar Start -->
+    <!-- <div class="container-fluid py-2 d-none d-lg-flex">
+        <div class="container">
+            <div class="d-flex justify-content-between">
+                <div>
+                    <small class="me-3"><i class="fa fa-map-marker-alt me-2"></i>123 Street, New York, USA</small>
+                    <small class="me-3"><i class="fa fa-clock me-2"></i>Mon-Sat 09am-5pm, Sun Closed</small>
+                </div>
+                <nav class="breadcrumb mb-0">
+                    <a class="breadcrumb-item small text-body" href="#">Career</a>
+                    <a class="breadcrumb-item small text-body" href="#">Support</a>
+                    <a class="breadcrumb-item small text-body" href="#">Terms</a>
+                    <a class="breadcrumb-item small text-body" href="#">FAQs</a>
+                </nav>
+            </div>
+        </div>
+    </div> -->
+    <!-- Topbar End -->
+
+
+    <!-- Brand Start -->
+    <div class="container-fluid bg-primary text-white pt-2 pb-4 d-none d-lg-flex">
+        <div class="container pb-2">
+            <div class="d-flex align-items-center justify-content-between">
+              <a href="index.html" class="d-flex align-items-center text-white text-decoration-none">
+    <img src="img/swastik.png" class="logo-img" alt="logo">
+    <span class="h3 mb-0 text-white">Swastik Diagnostik Center</span>
+</a>
+
+  <div class="d-flex">
+                    <i class="bi bi-telephone-inbound fs-2"></i>
+                    <div class="ms-3">
+                        <h5 class="text-white mb-0">Call Now</h5>
+                        <span>+91 9109393919</span>
+                    </div>
+                </div>
+
+
+                
+                
+            </div>
+        </div>
+    </div>
+    <!-- Brand End -->
+
+
+    <!-- Navbar Start -->
+    <div class="container-fluid sticky-top">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light bg-white py-lg-0 px-lg-3">
+                <a href="index.html" class="navbar-brand d-lg-none">
+                    <h1 class="text-primary m-0 "><span class="text-dark" style="text-decoration: underline">SWASTIK</span></h1>
+                </a>
+                <button type="button" class="navbar-toggler me-0" data-bs-toggle="collapse"
+                    data-bs-target="#navbarCollapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav">
+                        <a href="index.html" class="nav-item nav-link active">Home</a>
+                        <a href="about.html" class="nav-item nav-link">About</a>
+                        <a href="service.html" class="nav-item nav-link">Services</a>
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
+                            <div class="dropdown-menu bg-light m-0">
+                                <a href="team.html" class="dropdown-item">Our Team</a>
+                                <a href="appoinment.html" class="dropdown-item">Appoinment</a>
+                            </div>
+                        </div>
+                        <a href="contact.html" class="nav-item nav-link">Contact</a>
+                    </div>
+                    <div class="ms-auto d-none d-lg-flex">
+                        <a class="btn btn-sm-square btn-primary ms-2" href=""><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-sm-square btn-primary ms-2" href=""><i class="fab fa-instagram"></i>
+</a>
+                        <a class="btn btn-sm-square btn-primary ms-2" href=""><i class="fab fa-linkedin-in"></i></a>
+                        <a class="btn btn-sm-square btn-primary ms-2" href=""><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <!-- Navbar End -->
+
+
+    <!-- Carousel Start -->
+    <div class="container-fluid header-carousel px-0 mb-5">
+       <div id="header-carousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+            <img class="w-100" src="img/carousel-1.jpg" alt="Laboratory Image">
+            <div class="carousel-caption">
+                <div class="container">
+                    <div class="row justify-content-start">
+                        <div class="col-lg-7 text-start">
+                            <h1 class="display-1 text-white animated slideInRight mb-3">
+                                Trusted Diagnostic Laboratory
+                            </h1>
+                            <p class="mb-5 animated slideInRight">
+                                We provide accurate, reliable, and timely diagnostic services using advanced
+                                laboratory technology. Your health is our top priority.
+                            </p>
+                            <a href="#" class="btn btn-primary py-3 px-5 animated slideInRight">
+                                Book a Test
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+            <img class="w-100" src="img/carousel-2.jpg" alt="Doctors Image">
+            <div class="carousel-caption">
+                <div class="container">
+                    <div class="row justify-content-end">
+                        <div class="col-lg-7 text-end">
+                            <h1 class="display-1 text-white animated slideInLeft mb-3">
+                                Expert Doctors & Lab Professionals
+                            </h1>
+                            <p class="mb-5 animated slideInLeft">
+                                Our experienced doctors and skilled lab technicians ensure precise test results
+                                with complete care and professionalism.
+                            </p>
+                            <a href="#" class="btn btn-primary py-3 px-5 animated slideInLeft">
+                                View Services
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+         <!-- Slide 3 -->
+        <div class="carousel-item">
+            <img class="w-100" src="img/carousel-2.jpg" alt="Doctors Image">
+            <div class="carousel-caption">
+                <div class="container">
+                    <div class="row justify-content-end">
+                        <div class="col-lg-7 text-end">
+                            <h1 class="display-1 text-white animated slideInLeft mb-3">
+                                Expert Doctors & Lab Professionals
+                            </h1>
+                            <p class="mb-5 animated slideInLeft">
+                                Our experienced doctors and skilled lab technicians ensure precise test results
+                                with complete care and professionalism.
+                            </p>
+                            <a href="#" class="btn btn-primary py-3 px-5 animated slideInLeft">
+                                View Services
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#header-carousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#header-carousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+    </div>
+    <!-- Carousel End -->
+
+
+    <!-- About Start -->
+ <div class="container-fluid py-5">
+    <div class="container pb-5">
+        <div class="row g-5">
+
+            <!-- Images Section -->
+            <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s">
+                <div class="row g-0">
+                    <div class="col-6">
+                        <img class="img-fluid" src="img/about-1.jpg" alt="Lab Equipment">
+                    </div>
+                    <div class="col-6">
+                        <img class="img-fluid" src="img/about-2.jpg" alt="Pathology Lab">
+                    </div>
+                    <div class="col-6">
+                        <img class="img-fluid" src="img/about-3.jpg" alt="Blood Test">
+                    </div>
+                    <div class="col-6">
+                        <div class="bg-primary w-100 h-100 mt-n5 ms-n5 d-flex flex-column align-items-center justify-content-center">
+                            <div class="icon-box-light">
+                                <i class="bi bi-award text-dark"></i>
+                            </div>
+                            <h1 class="display-1 text-white mb-0" data-toggle="counter-up">25</h1>
+                            <small class="fs-5 text-white">Years of Excellence</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content Section -->
+            <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
+                <h1 class="display-6 mb-4">
+                    Swastik Diagnostic Center – Trusted Name in Accurate Testing
+                </h1>
+
+                <p class="mb-4">
+                    Swastik Diagnostic Center is committed to providing accurate, reliable, and timely
+                    diagnostic services. With advanced laboratory technology and experienced professionals,
+                    we ensure high-quality testing and patient care.
+                </p>
+
+                <p class="mb-4">
+                    Our center follows strict quality standards and hygiene protocols to deliver precise
+                    results. From routine blood tests to specialized diagnostics, we are dedicated to your
+                    health and well-being.
+                </p>
+
+                <!-- Facts -->
+                <div class="row g-4 g-sm-5 justify-content-center">
+
+                    <div class="col-sm-6">
+                        <div class="about-fact btn-square flex-column rounded-circle bg-primary ms-sm-auto">
+                            <p class="text-white mb-0">Certified Tests</p>
+                            <h1 class="text-white mb-0" data-toggle="counter-up">5000</h1>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 text-start">
+                        <div class="about-fact btn-square flex-column rounded-circle bg-secondary me-sm-auto">
+                            <p class="text-white mb-0">Tests Completed</p>
+                            <h1 class="text-white mb-0" data-toggle="counter-up">25000</h1>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6">
+                        <div class="about-fact mt-n130 btn-square flex-column rounded-circle bg-dark mx-sm-auto">
+                            <p class="text-white mb-0">Happy Patients</p>
+                            <h1 class="text-white mb-0" data-toggle="counter-up">20000</h1>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+    <!-- About End -->
+
+
+    <!-- Service Start -->
+   <div class="container-fluid container-service py-5">
+    <div class="container pt-5">
+
+        <!-- Heading -->
+        <div class="text-center mx-auto wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+            <h1 class="display-6 mb-3">Our Diagnostic Services</h1>
+            <p class="mb-5">
+                Swastik Diagnostic Center offers a wide range of accurate and affordable laboratory tests
+                using modern technology and strict quality control standards.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Service 1 -->
+            <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="service-item">
+                    <div class="icon-box-primary mb-4">
+                        <i class="bi bi-heart-pulse text-dark"></i>
+                    </div>
+                    <h5 class="mb-3">Pathology Tests</h5>
+                    <p class="mb-4">
+                        Comprehensive pathology testing with accurate reports to help diagnose diseases
+                        effectively.
+                    </p>
+                    <a class="btn btn-light px-3" href="#">Read More<i class="bi bi-chevron-double-right ms-1"></i></a>
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="service-item">
+                    <div class="icon-box-primary mb-4">
+                        <i class="bi bi-lungs text-dark"></i>
+                    </div>
+                    <h5 class="mb-3">Microbiology Tests</h5>
+                    <p class="mb-4">
+                        Reliable microbiology tests to detect infections and ensure proper medical treatment.
+                    </p>
+                    <a class="btn btn-light px-3" href="#">Read More<i class="bi bi-chevron-double-right ms-1"></i></a>
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="service-item">
+                    <div class="icon-box-primary mb-4">
+                        <i class="bi bi-virus text-dark"></i>
+                    </div>
+                    <h5 class="mb-3">Biochemistry Tests</h5>
+                    <p class="mb-4">
+                        Advanced biochemistry testing for liver, kidney, sugar, cholesterol, and more.
+                    </p>
+                    <a class="btn btn-light px-3" href="#">Read More<i class="bi bi-chevron-double-right ms-1"></i></a>
+                </div>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.7s">
+                <div class="service-item">
+                    <div class="icon-box-primary mb-4">
+                        <i class="bi bi-capsule-pill text-dark"></i>
+                    </div>
+                    <h5 class="mb-3">Histopathology Tests</h5>
+                    <p class="mb-4">
+                        Detailed tissue examination to detect abnormalities and support accurate diagnosis.
+                    </p>
+                    <a class="btn btn-light px-3" href="#">Read More<i class="bi bi-chevron-double-right ms-1"></i></a>
+                </div>
+            </div>
+
+            <!-- Service 5 -->
+            <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="service-item">
+                    <div class="icon-box-primary mb-4">
+                        <i class="bi bi-capsule text-dark"></i>
+                    </div>
+                    <h5 class="mb-3">Urine Examination</h5>
+                    <p class="mb-4">
+                        Routine and advanced urine tests for kidney function and infection detection.
+                    </p>
+                    <a class="btn btn-light px-3" href="#">Read More<i class="bi bi-chevron-double-right ms-1"></i></a>
+                </div>
+            </div>
+
+            <!-- Service 6 -->
+            <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="service-item">
+                    <div class="icon-box-primary mb-4">
+                        <i class="bi bi-prescription2 text-dark"></i>
+                    </div>
+                    <h5 class="mb-3">Blood Tests</h5>
+                    <p class="mb-4">
+                        Accurate blood testing including CBC, blood sugar, lipid profile, and more.
+                    </p>
+                    <a class="btn btn-light px-3" href="#">Read More<i class="bi bi-chevron-double-right ms-1"></i></a>
+                </div>
+            </div>
+
+            <!-- Service 7 -->
+            <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="service-item">
+                    <div class="icon-box-primary mb-4">
+                        <i class="bi bi-clipboard2-pulse text-dark"></i>
+                    </div>
+                    <h5 class="mb-3">Fever Profile Tests</h5>
+                    <p class="mb-4">
+                        Complete fever testing including malaria, dengue, typhoid, and viral infections.
+                    </p>
+                    <a class="btn btn-light px-3" href="#">Read More<i class="bi bi-chevron-double-right ms-1"></i></a>
+                </div>
+            </div>
+
+            <!-- Service 8 -->
+            <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.7s">
+                <div class="service-item">
+                    <div class="icon-box-primary mb-4">
+                        <i class="bi bi-file-medical text-dark"></i>
+                    </div>
+                    <h5 class="mb-3">Allergy Tests</h5>
+                    <p class="mb-4">
+                        Advanced allergy testing to identify triggers and help manage allergic conditions.
+                    </p>
+                    <a class="btn btn-light px-3" href="#">Read More<i class="bi bi-chevron-double-right ms-1"></i></a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+    <!-- Service End -->
+
+
+    <!-- Appoinment Start -->
+  <div class="container-fluid py-5">
+    <div class="container">
+        <div class="row g-5">
+
+            <!-- Contact Info -->
+            <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+                <h1 class="display-6 mb-4">
+                    Accurate Reports You Can Trust
+                </h1>
+
+                <p>
+                    At Swastik Diagnostic Center, we ensure accurate, timely, and reliable test results
+                    using advanced laboratory equipment and strict quality control procedures.
+                </p>
+
+                <p class="mb-4">
+                    Our experienced technicians and pathologists are dedicated to providing the best
+                    diagnostic support for your health and well-being.
+                </p>
+
+                <div class="d-flex align-items-start wow fadeIn" data-wow-delay="0.3s">
+                    <div class="icon-box-primary">
+                        <i class="bi bi-geo-alt text-dark fs-1"></i>
+                    </div>
+                    <div class="ms-3">
+                        <h5>Lab Address</h5>
+                        <span>Swastik Diagnostic Center, Main Road, choti sadri [ R.J.]</span>
+                    </div>
+                </div>
+
+                <hr>
+
+                <div class="d-flex align-items-start wow fadeIn" data-wow-delay="0.4s">
+                    <div class="icon-box-primary">
+                        <i class="bi bi-clock text-dark fs-1"></i>
+                    </div>
+                    <div class="ms-3">
+                        <h5>Working Hours</h5>
+                        <span>day :- Monday – Sunday <br> time :- 8:00 AM – 8:00 PM</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Appointment Form -->
+            <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
+                <h2 class="mb-4">Book an Appointment</h2>
+
+                <form>
+                    <div class="row g-3">
+
+                        <div class="col-sm-6">
+                            <div class="form-floating">
+                                <input type="text" class="form-control" id="name" placeholder="Your Name">
+                                <label for="name">Patient Name</label>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <div class="form-floating">
+                                <input type="email" class="form-control" id="mail" placeholder="Your Email">
+                                <label for="mail">Email Address</label>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <div class="form-floating">
+                                <input type="text" class="form-control" id="mobile" placeholder="Your Mobile">
+                                <label for="mobile">Mobile Number</label>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <div class="form-floating">
+                                <select class="form-select" id="service">
+                                    <option selected>Blood Tests</option>
+                                    <option>Pathology Tests</option>
+                                    <option>Biochemistry Tests</option>
+                                    <option>Microbiology Tests</option>
+                                    <option>Urine Examination</option>
+                                    <option>Fever Profile Tests</option>
+                                </select>
+                                <label for="service">Select Test / Service</label>
+                            </div>
+                        </div>
+
+                        <div class="col-12">
+                            <div class="form-floating">
+                                <textarea class="form-control" id="message"
+                                    placeholder="Leave a message here" style="height: 130px"></textarea>
+                                <label for="message">Additional Message (Optional)</label>
+                            </div>
+                        </div>
+
+                        <div class="col-12 text-center">
+                            <button class="btn btn-primary w-100 py-3" type="submit">
+                                Book Appointment
+                            </button>
+                        </div>
+
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+    <!-- Appoinment Start -->
+
+
+    <!-- Team Start -->
+    <div class="container-fluid container-team py-5">
+    <div class="container pb-5">
+
+        <!-- Founder / CEO -->
+        <div class="row g-5 align-items-center mb-5">
+            <div class="col-md-6 wow fadeIn" data-wow-delay="0.3s">
+                <img class="img-fluid w-100" src="img/aayush.jpg" alt="Aayush Patidar">
+            </div>
+
+            <div class="col-md-6 wow fadeIn" data-wow-delay="0.5s">
+                <h1 class="display-6 mb-3">Aayush Patidar</h1>
+                <p class="mb-1">CEO & Founder</p>
+                <p class="mb-5">Swastik Diagnostic Center choti sadri [R. J.]</p>
+
+                <h3 class="mb-3">Biography</h3>
+
+                <p class="mb-4">
+                    Aayush Patidar is the Founder and CEO of Swastik Diagnostic Center. With a strong vision
+                    to provide accurate, affordable, and reliable diagnostic services, he has built the
+                    center with a focus on quality, transparency, and patient care.
+                </p>
+
+                <p class="mb-4">
+                    Under his leadership, Swastik Diagnostic Center follows modern laboratory standards,
+                    advanced technology, and strict quality control to ensure precise test results and
+                    complete patient satisfaction.
+                </p>
+
+                <div class="d-flex">
+                    <a class="btn btn-lg-square btn-primary me-2" href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-lg-square btn-primary me-2" href="#"><i class="fab fa-instagram"></i>
+</a>
+                    <a class="btn btn-lg-square btn-primary me-2" href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a class="btn btn-lg-square btn-primary me-2" href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Team Members -->
+        <div class="row g-4">
+
+            <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="team-item">
+                    <div class="position-relative overflow-hidden">
+                        <img class="img-fluid w-100" src="img/team-2.jpg" alt="">
+                        <div class="team-social">
+                            <a class="btn btn-square btn-light mx-1" href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-square btn-light mx-1" href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="text-center p-4">
+                        <h5 class="mb-1">Akshita Patidar</h5>
+                        <span>Senior Lab Technician</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="team-item">
+                    <div class="position-relative overflow-hidden">
+                        <img class="img-fluid w-100" src="img/team-3.jpg" alt="">
+                        <div class="team-social">
+                            <a class="btn btn-square btn-light mx-1" href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-square btn-light mx-1" href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="text-center p-4">
+                        <h5 class="mb-1">Hemant Patidar</h5>
+                        <span>Pathology Technician</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="team-item">
+                    <div class="position-relative overflow-hidden">
+                        <img class="img-fluid w-100" src="img/team-4.jpg" alt="">
+                        <div class="team-social">
+                            <a class="btn btn-square btn-light mx-1" href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-square btn-light mx-1" href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="text-center p-4">
+                        <h5 class="mb-1">Pooja Joshi</h5>
+                        <span>Microbiology Expert</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.7s">
+                <div class="team-item">
+                    <div class="position-relative overflow-hidden">
+                        <img class="img-fluid w-100" src="img/team-5.jpg" alt="">
+                        <div class="team-social">
+                            <a class="btn btn-square btn-light mx-1" href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-square btn-light mx-1" href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="text-center p-4">
+                        <h5 class="mb-1">Amit Patel</h5>
+                        <span>Lab Assistant</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+    <!-- Team End -->
+<a href="https://wa.me/919109393919" target="_blank" class="whatsapp-btn">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+    <!-- Footer Start -->
+    <div class="container-fluid footer position-relative bg-dark text-white-50 py-5 wow fadeIn" data-wow-delay="0.1s">
+    <div class="container">
+        <div class="row g-5 py-5">
+
+            <!-- Lab Info -->
+            <div class="col-lg-6 pe-lg-5">
+                <a href="index.html" class="navbar-brand">
+                    <h1 class="h1 text-primary mb-0">
+                        Swastik <span class="text-white">Diagnostic Center</span>
+                    </h1>
+                </a>
+
+                <p class="fs-5 mb-4">
+                    Swastik Diagnostic Center is committed to providing accurate, reliable, and affordable
+                    diagnostic services using modern laboratory technology and experienced professionals.
+                </p>
+
+                <p>
+                    <i class="fa fa-map-marker-alt me-2"></i>
+                    Swastik Diagnostic Center, Main Road, choti sadri [ R.J.]
+                </p>
+                <p>
+                    <i class="fa fa-phone-alt me-2"></i>
+                    +91 91093 93919
+                </p>
+                <p>
+                    <i class="fa fa-envelope me-2"></i>
+                    swastikdiagnostic@gmail.com
+                </p>
+
+                <div class="d-flex mt-4">
+                    <a class="btn btn-lg-square btn-primary me-2" href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-lg-square btn-primary me-2" href="#"><i class="fab fa-instagram"></i></a>
+                    <a class="btn btn-lg-square btn-primary me-2" href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a class="btn btn-lg-square btn-primary me-2" href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <!-- Links & Newsletter -->
+            <div class="col-lg-6 ps-lg-5">
+                <div class="row g-5">
+
+                    <div class="col-sm-6">
+                        <h4 class="text-light mb-4">Quick Links</h4>
+                        <a class="btn btn-link" href="#">Home</a>
+                        <a class="btn btn-link" href="#">About Us</a>
+                        <a class="btn btn-link" href="#">Our Services</a>
+                        <a class="btn btn-link" href="#">Book Appointment</a>
+                        <a class="btn btn-link" href="#">Contact Us</a>
+                    </div>
+
+                    <div class="col-sm-6">
+                        <h4 class="text-light mb-4">Our Services</h4>
+                        <a class="btn btn-link" href="#">Blood Tests</a>
+                        <a class="btn btn-link" href="#">Pathology Tests</a>
+                        <a class="btn btn-link" href="#">Urine Examination</a>
+                        <a class="btn btn-link" href="#">Fever Profile</a>
+                        <a class="btn btn-link" href="#">Allergy Tests</a>
+                    </div>
+
+                    <div class="col-sm-12">
+                        <h4 class="text-light mb-4">Newsletter</h4>
+                        <p>Subscribe to get health tips, test updates, and special offers.</p>
+                        <div class="w-100">
+                            <div class="input-group">
+                                <input
+                                    type="email"
+                                    class="form-control border-0 py-3 px-4"
+                                    style="background: rgba(255, 255, 255, .1);"
+                                    placeholder="Your Email Address">
+                                <button class="btn btn-primary px-4">
+                                    Subscribe
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+    <!-- Footer End -->
+
+
+    <!-- Copyright Start -->
+    <div class="container-fluid copyright bg-dark text-white-50 py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; <a href="#">swastik</a>. All Rights Reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <!--/*** The author’s attribution link below must remain intact on your website. ***/-->
+                    <!--/*** If you wish to remove this credit link, please purchase the Pro Version from https://htmlcodex.com . ***/-->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Copyright End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
